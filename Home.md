@@ -1,1 +1,1 @@
-Welcome to the Battle wiki!
+Main page of the wiki.
